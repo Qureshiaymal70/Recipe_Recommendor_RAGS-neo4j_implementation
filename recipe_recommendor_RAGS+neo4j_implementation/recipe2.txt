@@ -1,0 +1,18 @@
+Spaghetti Carbonara
+Cuisine: Italian
+Time: 20 minutes
+Dietary: contains-eggs contains-dairy
+
+Ingredients: 400g spaghetti, 200g pancetta, 4 large eggs, 100g parmesan cheese, 100g pecorino cheese, 4 cloves garlic, black pepper, salt
+
+Instructions:
+Step 1: Bring a large pot of salted water to boil and cook spaghetti until al dente.
+Step 2: While pasta cooks, fry the pancetta in a large pan over medium heat until crispy.
+Step 3: Add minced garlic to the pancetta and cook for 1 minute.
+Step 4: In a bowl, whisk together eggs, parmesan, and pecorino. Season with black pepper.
+Step 5: Reserve 1 cup pasta cooking water before draining the pasta.
+Step 6: Add hot drained pasta directly into the pan with pancetta. Remove from heat.
+Step 7: Pour egg and cheese mixture over pasta, tossing quickly.
+Step 8: Add pasta water a little at a time until creamy. Serve immediately.
+
+Serves: 4
